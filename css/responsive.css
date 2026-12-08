@@ -1,0 +1,9 @@
+@media(max-width:1000px){.fc{flex-basis:calc(50% - 8px)}.card{flex-basis:calc(33.3% - 11px)}.tg,.ab,.mg{grid-template-columns:1fr}}
+@media(max-width:820px){
+ .bur{display:block;margin-left:auto}.ctl{order:3}
+ #menu{display:none;position:absolute;top:62px;left:0;right:0;flex-direction:column;align-items:flex-start;gap:14px;background:var(--bg);padding:18px 20px;border-bottom:1px solid var(--line);max-height:80vh;overflow:auto}
+ body.mo #menu{display:flex}.ddm{position:static;margin-top:8px}
+ .hg{grid-template-columns:1fr;min-height:0;text-align:center}.hc p{margin:0 auto}.btns{justify-content:center}section{padding:40px 0}.hero{padding-top:24px}
+}
+@media(max-width:560px){.fc{flex-basis:80%}.card{flex-basis:72%}.f2{grid-template-columns:1fr}.tiles{grid-template-columns:repeat(2,1fr)}.nb{gap:8px}.logo{font-size:22px}form{padding:16px}.sh h2{font-size:22px}.btn{padding:11px 16px}}
+@media(max-width:380px){.ctl button{padding:5px 4px}.sw button{width:24px;height:22px}}

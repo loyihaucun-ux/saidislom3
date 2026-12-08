@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="uz"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>BYD — Kelajakni haydang (demo)</title>
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css">
+</head><body id="top">
+<header class="nav"><div class="wrap nb">
+ <a class="logo" href="#top">BYD</a>
+ <nav id="menu">
+  <a href="#top" data-i="nHome"></a><a href="#models" data-i="nModels"></a><a href="#tech" data-i="nTech"></a><a href="#about" data-i="nAbout"></a><a href="#drive" data-i="nDrive"></a>
+  <div class="dd"><button id="ddb" aria-expanded="false"><span data-i="nMore"></span> ▾</button><div class="ddm" id="ddm"><a href="#dealers" data-i="dl"></a><a href="#faq" data-i="faq"></a><a href="#contact" data-i="nContact"></a></div></div>
+ </nav>
+ <div class="ctl" id="lang"><button data-l="0">UZ</button><button data-l="1">RU</button><button data-l="2">EN</button><button id="thb" aria-label="Theme">☀</button></div>
+ <button class="bur" id="bur" aria-label="Menu">☰</button>
+</div></header>
+
+<section class="hero"><div class="wrap hg">
+ <div class="hc"><h1 data-i="h1"></h1><p data-i="sub"></p><div class="btns"><a class="btn" href="#models" data-i="exp"></a><a class="btn o" href="#drive" data-i="book"></a></div></div>
+ <div class="hv"><img id="heroImg" alt="BYD"><div class="sw" id="sw"></div></div>
+</div></section>
+
+<section id="models"><div class="wrap">
+ <div class="sh"><h2 data-i="feat"></h2><div class="ar"><button data-s="fs" data-d="-1" aria-label="prev">‹</button><button data-s="fs" data-d="1" aria-label="next">›</button></div></div>
+ <div class="scr" id="fs"></div><div class="dots" id="fd"></div>
+ <div class="sh" style="margin-top:46px"><h2 data-i="cat"></h2><div class="ar"><button data-s="cs" data-d="-1" aria-label="prev">‹</button><button data-s="cs" data-d="1" aria-label="next">›</button></div></div>
+ <div class="scr" id="cs"></div>
+</div></section>
+
+<section id="tech"><div class="wrap"><h2 data-i="tech"></h2>
+ <div class="tg"><div class="tiles" id="tiles"></div><div class="timg"><img id="techImg" alt="Technology"></div></div>
+</div></section>
+
+<section id="about"><div class="wrap"><h2 data-i="about"></h2>
+ <div class="ab"><div class="abi"><img id="ab0" alt="BYD"></div><div><p data-i="abd"></p><div class="abs"><img id="ab1" alt="Team"><img id="ab2" alt="Team"></div></div></div>
+</div></section>
+
+<section id="drive"><div class="wrap"><h2 data-i="drive"></h2>
+ <form id="tf" novalidate>
+  <div class="f2"><label><span data-i="fn"></span><input name="n" autocomplete="given-name"></label><label><span data-i="ln"></span><input name="l" autocomplete="family-name"></label></div>
+  <div class="f2"><label><span>Email</span><input name="e" type="email" autocomplete="email"></label><label><span data-i="ph"></span><input name="p" inputmode="tel" placeholder="+998 90 123 45 67"></label></div>
+  <div class="f2"><label><span data-i="ct"></span><select name="c"><option>Tashkent</option><option>Samarkand</option><option>Bukhara</option><option>Andijan</option></select></label><label><span data-i="md"></span><select name="m" id="fm"></select></label></div>
+  <label><span data-i="dt"></span><input name="d" type="date" id="fd2"></label>
+  <label><span data-i="cm"></span><textarea name="k" rows="3"></textarea></label>
+  <div class="er" id="er" role="alert"></div><button class="btn" data-i="send"></button>
+ </form>
+</div></section>
+
+<section id="dealers"><div class="wrap"><h2 data-i="dl"></h2><div class="g3" id="dg"></div></div></section>
+<section id="faq"><div class="wrap"><h2 data-i="faq"></h2><div id="fq"></div></div></section>
+<footer id="contact"><div class="wrap"><b>BYD</b> · info@example.com · +998 71 000 00 00<p data-i="disc"></p></div></footer>
+
+<div class="md" id="md" hidden><div class="mb" role="dialog" aria-modal="true"><button class="x" id="mx" aria-label="Close">✕</button><div id="mc"></div></div></div>
+<script src="js/config.js"></script><script src="js/lang.js"></script><script src="js/app.js"></script>
+</body></html>
